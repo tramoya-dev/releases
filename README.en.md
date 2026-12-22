@@ -29,6 +29,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -File $env:TEMP\Instalar-Tramoya.p
 curl -fsSL https://github.com/tramoya-dev/releases/releases/latest/download/install.sh | bash
 ```
 
+**Scoop** (Windows):
+
+```powershell
+scoop bucket add tramoya https://github.com/tramoya-dev/scoop-bucket
+scoop install tramoya
+```
+
+**Homebrew** (macOS and Linux):
+
+```bash
+brew install tramoya-dev/tap/tramoya
+```
+
 **By hand**: download the package for your system from [Releases](https://github.com/tramoya-dev/releases/releases),
 check it against `SHA256SUMS.txt` and follow the [installation guide](https://tramoya.dev/en/installation/).
 
