@@ -1,10 +1,16 @@
 # Tramoya
 
-**Español** · [English](#english)
+**Español** · [English](README.en.md)
 
-Tramoya es una interfaz web local para trabajar con varias sesiones de Claude Code a la vez: pestañas y paneles, varias cuentas, worktrees, revisión de cambios y registro de eventos. Funciona en tu ordenador (solo escucha en `127.0.0.1`) en Windows, macOS y Linux.
+Tramoya es una interfaz web local para trabajar con varias sesiones de Claude Code a la vez: pestañas y paneles,
+varias cuentas, worktrees, revisión de cambios y registro de eventos. Funciona en tu ordenador (solo escucha en
+`127.0.0.1`) en Windows, macOS y Linux.
 
-Este repositorio solo contiene las **descargas** y sirve para **enviar comentarios**. El código fuente no es público.
+![Cuatro sesiones de Claude Code en una cuadrícula de Tramoya](img/tramoya.png)
+
+Documentación, novedades y vídeos de cómo se usa: **[tramoya.dev](https://tramoya.dev)**.
+
+Proyecto independiente, sin afiliación con Anthropic. Claude y Claude Code son marcas de Anthropic.
 
 ## Instalar
 
@@ -23,51 +29,36 @@ powershell -NoProfile -ExecutionPolicy Bypass -File $env:TEMP\Instalar-Tramoya.p
 curl -fsSL https://github.com/tramoya-dev/releases/releases/latest/download/install.sh | bash
 ```
 
-También puedes descargar el paquete de tu sistema desde [Versiones](https://github.com/tramoya-dev/releases/releases) y comprobarlo con `SHA256SUMS.txt`.
+**A mano**: descarga el paquete de tu sistema desde [Versiones](https://github.com/tramoya-dev/releases/releases),
+compruébalo con `SHA256SUMS.txt` y sigue la [guía de instalación](https://tramoya.dev/instalacion/).
 
-## Comentarios
+## Informar de un fallo o proponer una idea
 
-¿Algo falla o tienes una idea? Usa **Enviar comentarios** en la barra de estado de Tramoya (o `Ctrl+K` → «Enviar comentarios…») o [abre una incidencia](https://github.com/tramoya-dev/releases/issues/new). No incluyas datos privados.
+Lo más fácil es **Enviar comentarios** en Tramoya (el bocadillo de la barra de estado, `Ctrl+K` o *Acerca de*): añade
+la versión y el sistema, puede adjuntar las últimas líneas del registro y te enseña **exactamente** lo que se enviará,
+con tu carpeta de usuario cambiada y sin tokens. También puedes
+[abrir una incidencia](https://github.com/tramoya-dev/releases/issues/new/choose) aquí.
+
+**No pegues tokens, `.credentials.json` ni rutas o datos privados.** Un fallo de seguridad no va en una incidencia: lee
+[SECURITY.md](SECURITY.md).
+
+## El código
+
+Este repositorio contiene las **descargas** y recibe los **comentarios**. El código fuente de Tramoya es privado, por
+ahora.
+
+## ¿Te sirve Tramoya?
+
+Dale una [estrella](https://github.com/tramoya-dev/releases) en GitHub o
+[cuéntame qué tal](https://github.com/tramoya-dev/releases/issues/new?template=comentarios.yml) (o con **Contar qué
+tal** en *Acerca de*). La cerveza me la pago yo 🍺
 
 ## Licencia
 
-© 2026 Ing. Hugo Valer Rojas. Software propietario de uso gratuito: puedes usarlo libremente; no se permite redistribuirlo modificado ni descompilarlo.
+Software propietario de uso gratuito: puedes usarlo libremente, pero no redistribuirlo modificado ni descompilarlo.
+El texto completo está en la [licencia](https://tramoya.dev/licencia/) y en `LICENSE.txt` dentro de cada paquete; los
+componentes de código abierto que incluye y sus licencias, en `THIRD-PARTY-NOTICES.txt`, junto a él.
 
-Tramoya es un proyecto independiente y **no está afiliado a Anthropic**. Claude y Claude Code son marcas de Anthropic.
+© 2026 Ing. Hugo Valer Rojas · [Normas de convivencia](CODE_OF_CONDUCT.md)
 
----
-
-## English
-
-Tramoya is a local web UI for working with several Claude Code sessions at once: tabs and panes, multiple accounts, worktrees, change review and an event journal. It runs on your computer (it only listens on `127.0.0.1`) on Windows, macOS and Linux.
-
-This repository only holds the **downloads** and is the place to **send feedback**. The source code is not public.
-
-### Install
-
-You need [Claude Code](https://docs.claude.com/claude-code) installed and signed in.
-
-**Windows** (PowerShell, no administrator rights needed):
-
-```powershell
-irm https://github.com/tramoya-dev/releases/releases/latest/download/Instalar-Tramoya.ps1 -OutFile $env:TEMP\Instalar-Tramoya.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File $env:TEMP\Instalar-Tramoya.ps1
-```
-
-**macOS and Linux**:
-
-```bash
-curl -fsSL https://github.com/tramoya-dev/releases/releases/latest/download/install.sh | bash
-```
-
-You can also download the package for your system from [Releases](https://github.com/tramoya-dev/releases/releases) and check it against `SHA256SUMS.txt`.
-
-### Feedback
-
-Something broken, or an idea? Use **Send feedback** in Tramoya's status bar (or `Ctrl+K` → "Send feedback…") or [open an issue](https://github.com/tramoya-dev/releases/issues/new). Don't include private data.
-
-### License
-
-© 2026 Ing. Hugo Valer Rojas. Proprietary software, free to use: you may use it freely; redistributing modified copies or decompiling it is not allowed.
-
-Tramoya is an independent project and is **not affiliated with Anthropic**. Claude and Claude Code are trademarks of Anthropic.
+Hecho por El Gato Original. Desde la v0.2.0, Tramoya se desarrolla con Tramoya.

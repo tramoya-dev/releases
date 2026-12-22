@@ -1,0 +1,22 @@
+name: Idea
+description: Propón algo nuevo o una mejora · Suggest something new or an improvement
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No pegues tokens, `.credentials.json` ni rutas o datos privados.**
+        **Do not paste tokens, `.credentials.json`, or private paths or data.**
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué te gustaría poder hacer · What you would like to be able to do
+      description: Cuéntalo desde tu trabajo, no desde la solución · Describe it from your work, not from the solution
+    validations:
+      required: true
+  - type: textarea
+    id: hoy
+    attributes:
+      label: Cómo lo haces hoy · How you do it today
+    validations:
+      required: false

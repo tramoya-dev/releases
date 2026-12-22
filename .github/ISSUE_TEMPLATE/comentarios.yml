@@ -1,0 +1,17 @@
+name: Desde Tramoya · From Tramoya
+description: Lo que abre «Enviar comentarios» → «Abrir en GitHub» · What "Send feedback" → "Open on GitHub" opens
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No pegues tokens, `.credentials.json` ni rutas o datos privados.**
+        **Do not paste tokens, `.credentials.json`, or private paths or data.**
+
+        Tramoya ya ha rellenado el texto; revísalo antes de enviarlo.
+        Tramoya has already filled in the text; review it before sending.
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Comentario · Feedback
+    validations:
+      required: true

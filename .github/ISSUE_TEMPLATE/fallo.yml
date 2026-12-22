@@ -1,0 +1,48 @@
+name: Fallo · Bug
+description: Algo no funciona como esperabas · Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No pegues tokens, `.credentials.json` ni rutas o datos privados.**
+        **Do not paste tokens, `.credentials.json`, or private paths or data.**
+
+        Más fácil: **Enviar comentarios** en Tramoya rellena la versión y el sistema y te enseña lo que se enviará.
+        Easier: **Send feedback** in Tramoya fills in the version and the system and shows you what will be sent.
+
+        Un fallo de seguridad no va aquí: lee SECURITY.md · A security issue does not go here: read SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Tramoya · Tramoya version
+      description: Acerca de, o la barra de estado · About, or the status bar
+      placeholder: "0.2.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema · System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo · Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperabas y qué pasó · What you expected and what happened
+    validations:
+      required: true
