@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 842" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Cómo habla Tramoya con Claude Code</title>
+<desc id="d">En el chat, Tramoya habla con un proceso de Claude Code por sesión mediante stream-json: mensajes, permisos y coste por su entrada y su salida; si el proceso se cae, vuelve con --resume. En la vista Claude Code, el programa corre en un terminal real (PTY) y sus hooks avisan a Tramoya de los turnos, los permisos y las herramientas. En los relevos, cada sesión del equipo ve el MCP tramoya, con dos herramientas que solo proponen; cuando pulsas Enviar, el relevo llega a la sesión de destino como un mensaje más. Versión mínima de Claude Code 2.1.323 y probada 2.1.358; una más nueva funciona y Salud lo dice.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bcb2ca"/></marker></defs>
+<rect width="1200" height="842" fill="#100e16"/>
+<text x="40" y="52" font-size="26" fill="#f5effa" font-weight="700">Cómo habla Tramoya con Claude Code</text>
+<text x="40" y="80" font-size="16" fill="#bcb2ca">Tres caminos, uno por cada forma de trabajar, y siempre el mismo programa que usas en tu terminal</text>
+<text x="60" y="122" font-size="14" fill="#bcb2ca" font-weight="700">En Tramoya</text>
+<text x="430" y="122" font-size="14" fill="#bcb2ca" font-weight="700">Cómo viaja</text>
+<text x="840" y="122" font-size="14" fill="#bcb2ca" font-weight="700">En Claude Code</text>
+<rect x="40" y="140" width="1120" height="158" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1"/>
+<text x="58" y="166" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">CHAT</text>
+<rect x="60" y="182" width="300" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="76" y="212" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">chat</text>
+<text x="76" y="240" font-size="14" fill="#bcb2ca">Escribes y apruebas los permisos</text>
+<text x="76" y="260" font-size="14" fill="#bcb2ca">en tarjetas.</text>
+<rect x="430" y="182" width="340" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="446" y="212" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">stream-json</text>
+<text x="446" y="240" font-size="14" fill="#bcb2ca">Mensajes, permisos y coste por la</text>
+<text x="446" y="260" font-size="14" fill="#bcb2ca">entrada y la salida del proceso.</text>
+<rect x="840" y="182" width="300" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="856" y="212" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">claude -p</text>
+<text x="856" y="240" font-size="14" fill="#bcb2ca">Un proceso por sesión; si se cae,</text>
+<text x="856" y="260" font-size="14" fill="#bcb2ca">vuelve con --resume.</text>
+<path d="M366 230 L424 230" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<path d="M776 230 L834 230" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<rect x="40" y="316" width="1120" height="178" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1"/>
+<text x="58" y="342" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">VISTA CLAUDE CODE</text>
+<rect x="60" y="358" width="300" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="76" y="388" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">vista Claude Code</text>
+<text x="76" y="416" font-size="14" fill="#bcb2ca">La interfaz de siempre de</text>
+<text x="76" y="436" font-size="14" fill="#bcb2ca">Claude Code, en un panel.</text>
+<rect x="430" y="358" width="340" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="446" y="388" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">PTY · hooks</text>
+<text x="446" y="416" font-size="14" fill="#bcb2ca">Un terminal real; los hooks avisan a</text>
+<text x="446" y="436" font-size="14" fill="#bcb2ca">Tramoya de turnos, permisos y</text>
+<text x="446" y="456" font-size="14" fill="#bcb2ca">herramientas.</text>
+<rect x="840" y="358" width="300" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="856" y="388" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">claude</text>
+<text x="856" y="416" font-size="14" fill="#bcb2ca">El mismo programa que usas en tu</text>
+<text x="856" y="436" font-size="14" fill="#bcb2ca">terminal.</text>
+<path d="M366 416 L424 416" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<path d="M776 416 L834 416" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<rect x="40" y="512" width="1120" height="198" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1"/>
+<text x="58" y="538" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">RELEVOS</text>
+<rect x="60" y="554" width="300" height="136" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="76" y="584" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">franja de relevos</text>
+<text x="76" y="612" font-size="14" fill="#bcb2ca">Enviar, Editar o Descartar lo que</text>
+<text x="76" y="632" font-size="14" fill="#bcb2ca">propone otra sesión; al enviarlo,</text>
+<text x="76" y="652" font-size="14" fill="#bcb2ca">llega a la de destino como un</text>
+<text x="76" y="672" font-size="14" fill="#bcb2ca">mensaje más.</text>
+<rect x="430" y="554" width="340" height="136" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="446" y="584" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">MCP tramoya</text>
+<text x="446" y="612" font-size="14" fill="#bcb2ca">Dos herramientas, equipo y</text>
+<text x="446" y="632" font-size="14" fill="#bcb2ca">proponer_relevo, que solo proponen.</text>
+<rect x="840" y="554" width="300" height="136" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="856" y="584" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">claude</text>
+<text x="856" y="612" font-size="14" fill="#bcb2ca">Cada sesión del equipo las ve</text>
+<text x="856" y="632" font-size="14" fill="#bcb2ca">como herramientas suyas.</text>
+<path d="M366 622 L424 622" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<path d="M776 622 L834 622" fill="none" stroke="#bcb2ca" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<rect x="40" y="734" width="1120" height="52" rx="12" fill="#3a2d55" stroke="#c5afff" stroke-width="1.5"/>
+<rect x="56" y="748" width="113.3" height="24" rx="12" fill="#c5afff"/>
+<text x="112.6" y="765" font-size="13" fill="#171025" font-weight="700" text-anchor="middle" letter-spacing="0.6">VERSIONES</text>
+<text x="183.3" y="766" font-size="15" fill="#efe7ff" font-weight="600">Mínima 2.1.323, probada 2.1.358: una más nueva funciona y Salud lo dice.</text>
+<text x="40" y="822" font-size="13" fill="#bcb2ca">Cada semana, nuestra CI comprueba que la última Claude Code acepta las opciones que usa Tramoya.</text>
+</svg>

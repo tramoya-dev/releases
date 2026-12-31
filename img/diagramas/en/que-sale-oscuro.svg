@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 854" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">What leaves your machine</title>
+<desc id="d">Automatic: one check a day to api.github.com for a new version, which you can turn off in Settings or with TRAMOYA_UPDATE_CHECK=0, and the pull request status of the open branch with gh, if its remote is GitHub and gh is signed in. Only when you ask: cloning a repo, pushing a branch and creating or merging a pull request, sending feedback with gh after seeing the draft, updating and requesting the Tailscale HTTPS certificate. What Claude Code sends to Anthropic goes directly and does not pass through Tramoya. Nothing else: no telemetry and no servers of our own.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bcb2ca"/></marker></defs>
+<rect width="1200" height="854" fill="#100e16"/>
+<text x="40" y="52" font-size="26" fill="#f5effa" font-weight="700">What leaves your machine</text>
+<text x="40" y="80" font-size="16" fill="#bcb2ca">Everything Tramoya sends out, and what other programs send on their own</text>
+<rect x="40" y="104" width="357.3" height="618" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1"/>
+<text x="58" y="130" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">AUTOMATIC</text>
+<rect x="56" y="148" width="325.3" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="72" y="178" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">api.github.com</text>
+<text x="72" y="206" font-size="14" fill="#bcb2ca">Once a day: is there a new version?</text>
+<text x="72" y="226" font-size="14" fill="#bcb2ca">Turn it off in Settings or with</text>
+<text x="72" y="246" font-size="14" fill="#bcb2ca">TRAMOYA_UPDATE_CHECK=0.</text>
+<rect x="56" y="278" width="325.3" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="72" y="308" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">gh pr view</text>
+<text x="72" y="336" font-size="14" fill="#bcb2ca">The pull request status of the</text>
+<text x="72" y="356" font-size="14" fill="#bcb2ca">branch you have open, if its remote</text>
+<text x="72" y="376" font-size="14" fill="#bcb2ca">is GitHub and gh is signed in.</text>
+<rect x="421.3" y="104" width="357.3" height="618" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="439.3" y="130" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">ONLY WHEN YOU ASK</text>
+<rect x="437.3" y="148" width="325.3" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="453.3" y="178" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">git clone</text>
+<text x="453.3" y="206" font-size="14" fill="#bcb2ca">Cloning a repo from the URL you</text>
+<text x="453.3" y="226" font-size="14" fill="#bcb2ca">type.</text>
+<rect x="437.3" y="258" width="325.3" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="453.3" y="288" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">git push · gh pr</text>
+<text x="453.3" y="316" font-size="14" fill="#bcb2ca">Pushing the branch and creating or</text>
+<text x="453.3" y="336" font-size="14" fill="#bcb2ca">merging a pull request.</text>
+<rect x="437.3" y="368" width="325.3" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="453.3" y="398" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">gh issue create</text>
+<text x="453.3" y="426" font-size="14" fill="#bcb2ca">Feedback about Tramoya, after you</text>
+<text x="453.3" y="446" font-size="14" fill="#bcb2ca">see the draft.</text>
+<rect x="437.3" y="478" width="325.3" height="116" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="453.3" y="508" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">github.com</text>
+<text x="453.3" y="536" font-size="14" fill="#bcb2ca">Updating: on Windows the installer</text>
+<text x="453.3" y="556" font-size="14" fill="#bcb2ca">downloads it when you accept; on</text>
+<text x="453.3" y="576" font-size="14" fill="#bcb2ca">macOS and Linux you run the command.</text>
+<rect x="437.3" y="608" width="325.3" height="96" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="453.3" y="638" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">tailscale cert</text>
+<text x="453.3" y="666" font-size="14" fill="#bcb2ca">The HTTPS certificate, if you turn</text>
+<text x="453.3" y="686" font-size="14" fill="#bcb2ca">on TRAMOYA_HTTPS=tailscale.</text>
+<rect x="802.7" y="104" width="357.3" height="618" rx="14" fill="#221d2e" stroke="#7f7394" stroke-width="1"/>
+<text x="820.7" y="130" font-size="13" fill="#bcb2ca" font-weight="700" letter-spacing="0.8">CLAUDE CODE’S OWN</text>
+<rect x="818.7" y="148" width="325.3" height="136" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="834.7" y="178" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">claude</text>
+<text x="834.7" y="206" font-size="14" fill="#bcb2ca">What Claude Code sends to Anthropic</text>
+<text x="834.7" y="226" font-size="14" fill="#bcb2ca">goes directly with your account: not</text>
+<text x="834.7" y="246" font-size="14" fill="#bcb2ca">through Tramoya, which never reads</text>
+<text x="834.7" y="266" font-size="14" fill="#bcb2ca">your tokens.</text>
+<rect x="818.7" y="298" width="325.3" height="136" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<text x="834.7" y="328" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">tools · MCP</text>
+<text x="834.7" y="356" font-size="14" fill="#bcb2ca">Sessions use the network on their</text>
+<text x="834.7" y="376" font-size="14" fill="#bcb2ca">own (web searches, MCP servers): up</text>
+<text x="834.7" y="396" font-size="14" fill="#bcb2ca">to Claude Code and how you set it</text>
+<text x="834.7" y="416" font-size="14" fill="#bcb2ca">up.</text>
+<rect x="40" y="746" width="1120" height="52" rx="12" fill="#3a2d55" stroke="#c5afff" stroke-width="1.5"/>
+<rect x="56" y="760" width="143.7" height="24" rx="12" fill="#c5afff"/>
+<text x="127.8" y="777" font-size="13" fill="#171025" font-weight="700" text-anchor="middle" letter-spacing="0.6">NOTHING ELSE</text>
+<text x="213.7" y="778" font-size="15" fill="#efe7ff" font-weight="600">No telemetry and no servers of our own: Tramoya sends nothing that is not shown here.</text>
+<text x="40" y="834" font-size="13" fill="#bcb2ca">Your browser downloads images from other websites that a message or a Markdown file contains, when it shows them.</text>
+</svg>

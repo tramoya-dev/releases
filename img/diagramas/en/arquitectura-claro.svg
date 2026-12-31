@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 732" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How Tramoya is built</title>
+<desc id="d">Everything runs on your machine. The browser opens Tramoya on 127.0.0.1 over local HTTP and WebSocket. Tramoya, a single process that asks for the local key, launches Claude Code (chat and the Claude Code view), git, gh (optional) and the terminals, and keeps its data in your folder: studio.db and its backups. Access from another device is optional, with a revocable token per device.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#594a67"/></marker></defs>
+<rect width="1200" height="732" fill="#f9f6fc"/>
+<text x="40" y="52" font-size="26" fill="#231832" font-weight="700">How Tramoya is built</text>
+<text x="40" y="80" font-size="16" fill="#594a67">A single process on your machine between your browser and the tools you already use</text>
+<rect x="40" y="104" width="1120" height="496" rx="14" fill="#eee6f8" stroke="#85779a" stroke-width="1"/>
+<text x="58" y="130" font-size="13" fill="#594a67" font-weight="700" letter-spacing="0.8">YOUR MACHINE</text>
+<rect x="72" y="150" width="230" height="116" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="88" y="180" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">browser</text>
+<text x="88" y="208" font-size="14" fill="#594a67">The interface: chat,</text>
+<text x="88" y="228" font-size="14" fill="#594a67">terminal, diff and</text>
+<text x="88" y="248" font-size="14" fill="#594a67">editor, on 127.0.0.1.</text>
+<rect x="420" y="150" width="290" height="116" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="436" y="180" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">tramoya</text>
+<text x="436" y="208" font-size="14" fill="#594a67">A single process. Listens only</text>
+<text x="436" y="228" font-size="14" fill="#594a67">on your machine and asks for the</text>
+<text x="436" y="248" font-size="14" fill="#594a67">local key to get in.</text>
+<rect x="830" y="150" width="298" height="96" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="846" y="180" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">claude</text>
+<text x="846" y="208" font-size="14" fill="#594a67">Claude Code: your sessions, as</text>
+<text x="846" y="228" font-size="14" fill="#594a67">chat or in the Claude Code view.</text>
+<rect x="830" y="260" width="298" height="96" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="846" y="290" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">git</text>
+<text x="846" y="318" font-size="14" fill="#594a67">Diffs, worktrees and checkpoints</text>
+<text x="846" y="338" font-size="14" fill="#594a67">of your repos.</text>
+<rect x="830" y="370" width="298" height="96" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="846" y="400" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">gh</text>
+<text x="846" y="428" font-size="14" fill="#594a67">Optional: pull requests and</text>
+<text x="846" y="448" font-size="14" fill="#594a67">feedback.</text>
+<rect x="830" y="480" width="298" height="96" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="846" y="510" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">shell</text>
+<text x="846" y="538" font-size="14" fill="#594a67">The terminals: PowerShell, bash,</text>
+<text x="846" y="558" font-size="14" fill="#594a67">zsh or WSL.</text>
+<rect x="420" y="336" width="290" height="116" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<text x="436" y="366" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">data folder</text>
+<text x="436" y="394" font-size="14" fill="#594a67">studio.db with your tabs,</text>
+<text x="436" y="414" font-size="14" fill="#594a67">workspaces and settings, and its</text>
+<text x="436" y="434" font-size="14" fill="#594a67">backups.</text>
+<path d="M308 190 L414 190" fill="none" stroke="#594a67" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<rect x="321.7" y="167" width="78.7" height="21" rx="4" fill="#eee6f8"/>
+<text x="361" y="182" font-size="13" fill="#594a67" text-anchor="middle">HTTP · WS</text>
+<path d="M710 190 H770 M770 189 V528" fill="none" stroke="#594a67" stroke-width="2"/>
+<path d="M770 198 L824 198" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M770 308 L824 308" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M770 418 L824 418" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M770 528 L824 528" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M565 272 L565 330" fill="none" stroke="#594a67" stroke-width="2" marker-start="url(#punta)" marker-end="url(#punta)"/>
+<rect x="40" y="624" width="1120" height="52" rx="12" fill="#e7dbff" stroke="#634196" stroke-width="1.5"/>
+<rect x="56" y="638" width="123.4" height="24" rx="12" fill="#634196"/>
+<text x="117.7" y="655" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="0.6">BY DEFAULT</text>
+<text x="193.4" y="656" font-size="15" fill="#2e1d48" font-weight="600">Only on your machine. Another device, only if you turn it on: one revocable token per device.</text>
+<text x="40" y="712" font-size="13" fill="#594a67">Claude Code, git and gh talk to their own services: see “What leaves your machine”.</text>
+</svg>

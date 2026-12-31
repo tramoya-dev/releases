@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">The cycle of a session</title>
+<desc id="d">Five steps: you write a message; before the turn Tramoya saves a checkpoint of the files with git; Claude Code asks for permission and you see the diff before accepting; you review the changes and comment line by line; you commit, merge locally or open a pull request. You can always put the files back as they were before any message.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#594a67"/></marker></defs>
+<rect width="1200" height="440" fill="#f9f6fc"/>
+<text x="40" y="52" font-size="26" fill="#231832" font-weight="700">The cycle of a session</text>
+<text x="40" y="80" font-size="16" fill="#594a67">From message to commit, with a way back at every turn</text>
+<rect x="40" y="112" width="192" height="164" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<circle cx="70" cy="141" r="14" fill="#634196"/>
+<text x="70" y="146" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="94" y="146" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">message</text>
+<text x="56" y="178" font-size="14" fill="#594a67">You write what you</text>
+<text x="56" y="198" font-size="14" fill="#594a67">want in the session</text>
+<text x="56" y="218" font-size="14" fill="#594a67">for your folder.</text>
+<rect x="272" y="112" width="192" height="164" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<circle cx="302" cy="141" r="14" fill="#634196"/>
+<text x="302" y="146" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="326" y="146" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">checkpoint</text>
+<text x="288" y="178" font-size="14" fill="#594a67">Before the turn,</text>
+<text x="288" y="198" font-size="14" fill="#594a67">Tramoya saves a</text>
+<text x="288" y="218" font-size="14" fill="#594a67">snapshot of the</text>
+<text x="288" y="238" font-size="14" fill="#594a67">files with git.</text>
+<rect x="504" y="112" width="192" height="164" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<circle cx="534" cy="141" r="14" fill="#634196"/>
+<text x="534" y="146" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="558" y="146" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">permission</text>
+<text x="520" y="178" font-size="14" fill="#594a67">Claude Code asks for</text>
+<text x="520" y="198" font-size="14" fill="#594a67">permission and you</text>
+<text x="520" y="218" font-size="14" fill="#594a67">see the diff before</text>
+<text x="520" y="238" font-size="14" fill="#594a67">accepting.</text>
+<rect x="736" y="112" width="192" height="164" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<circle cx="766" cy="141" r="14" fill="#634196"/>
+<text x="766" y="146" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="790" y="146" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">review</text>
+<text x="752" y="178" font-size="14" fill="#594a67">You review the</text>
+<text x="752" y="198" font-size="14" fill="#594a67">changes and comment</text>
+<text x="752" y="218" font-size="14" fill="#594a67">line by line for</text>
+<text x="752" y="238" font-size="14" fill="#594a67">Claude Code to</text>
+<text x="752" y="258" font-size="14" fill="#594a67">apply.</text>
+<rect x="968" y="112" width="192" height="164" rx="10" fill="#fffbff" stroke="#85779a" stroke-width="1.5"/>
+<circle cx="998" cy="141" r="14" fill="#634196"/>
+<text x="998" y="146" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="1022" y="146" font-size="15" fill="#231832" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">commit · PR</text>
+<text x="984" y="178" font-size="14" fill="#594a67">You commit, merge</text>
+<text x="984" y="198" font-size="14" fill="#594a67">locally or open a</text>
+<text x="984" y="218" font-size="14" fill="#594a67">pull request.</text>
+<path d="M236 194 L266 194" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M468 194 L498 194" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M700 194 L730 194" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M932 194 L962 194" fill="none" stroke="#594a67" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M368 330 L368 284" fill="none" stroke="#594a67" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#punta)"/>
+<rect x="40" y="332" width="1120" height="52" rx="12" fill="#e7dbff" stroke="#634196" stroke-width="1.5"/>
+<rect x="56" y="346" width="82.8" height="24" rx="12" fill="#634196"/>
+<text x="97.4" y="363" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="0.6">ALWAYS</text>
+<text x="152.8" y="364" font-size="15" fill="#2e1d48" font-weight="600">Put the files back as they were before any message.</text>
+<text x="40" y="420" font-size="13" fill="#594a67">Checkpoints need the folder to be a git repo. Permissions depend on the mode you choose.</text>
+</svg>

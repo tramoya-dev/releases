@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 442" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">A relay between sessions</title>
+<desc id="d">One session, for example the analyst, proposes a message for another. It waits as a numbered draft above the target session. You decide: send it, edit it or discard it; nothing goes out without you. The receiving session, for example the builder, works and answers with another relay, which comes back to you.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bcb2ca"/></marker></defs>
+<rect width="1200" height="442" fill="#100e16"/>
+<text x="40" y="52" font-size="26" fill="#f5effa" font-weight="700">A relay between sessions</text>
+<text x="40" y="80" font-size="16" fill="#bcb2ca">The sessions in your team propose work; you decide what gets sent</text>
+<rect x="40" y="124" width="192" height="144" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<circle cx="70" cy="153" r="14" fill="#c5afff"/>
+<text x="70" y="158" font-size="14" fill="#171025" font-weight="700" text-anchor="middle">1</text>
+<text x="94" y="158" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">analyst</text>
+<text x="56" y="190" font-size="14" fill="#bcb2ca">A session in your</text>
+<text x="56" y="210" font-size="14" fill="#bcb2ca">team proposes a</text>
+<text x="56" y="230" font-size="14" fill="#bcb2ca">message for another.</text>
+<rect x="272" y="124" width="192" height="144" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<circle cx="302" cy="153" r="14" fill="#c5afff"/>
+<text x="302" y="158" font-size="14" fill="#171025" font-weight="700" text-anchor="middle">2</text>
+<text x="326" y="158" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">proposal</text>
+<text x="288" y="190" font-size="14" fill="#bcb2ca">It waits as a</text>
+<text x="288" y="210" font-size="14" fill="#bcb2ca">numbered draft (#N)</text>
+<text x="288" y="230" font-size="14" fill="#bcb2ca">above the target</text>
+<text x="288" y="250" font-size="14" fill="#bcb2ca">session.</text>
+<rect x="504" y="124" width="192" height="144" rx="10" fill="#3a2d55" stroke="#c5afff" stroke-width="3"/>
+<rect x="509" y="129" width="182" height="134" rx="7" fill="none" stroke="#c5afff" stroke-width="1"/>
+<circle cx="534" cy="153" r="14" fill="#c5afff"/>
+<text x="534" y="158" font-size="14" fill="#171025" font-weight="700" text-anchor="middle">3</text>
+<text x="558" y="158" font-size="15" fill="#efe7ff" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">you decide</text>
+<text x="520" y="190" font-size="14" fill="#efe7ff">Send, Edit or</text>
+<text x="520" y="210" font-size="14" fill="#efe7ff">Discard. Nothing is</text>
+<text x="520" y="230" font-size="14" fill="#efe7ff">sent without you.</text>
+<rect x="556.6" y="112" width="123.4" height="24" rx="12" fill="#c5afff"/>
+<text x="618.3" y="129" font-size="13" fill="#171025" font-weight="700" text-anchor="middle" letter-spacing="0.6">HUMAN GATE</text>
+<rect x="736" y="124" width="192" height="144" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<circle cx="766" cy="153" r="14" fill="#c5afff"/>
+<text x="766" y="158" font-size="14" fill="#171025" font-weight="700" text-anchor="middle">4</text>
+<text x="790" y="158" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">builder</text>
+<text x="752" y="190" font-size="14" fill="#bcb2ca">The target session</text>
+<text x="752" y="210" font-size="14" fill="#bcb2ca">receives the relay</text>
+<text x="752" y="230" font-size="14" fill="#bcb2ca">and works.</text>
+<rect x="968" y="124" width="192" height="144" rx="10" fill="#191622" stroke="#7f7394" stroke-width="1.5"/>
+<circle cx="998" cy="153" r="14" fill="#c5afff"/>
+<text x="998" y="158" font-size="14" fill="#171025" font-weight="700" text-anchor="middle">5</text>
+<text x="1022" y="158" font-size="15" fill="#f5effa" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-weight="700">result</text>
+<text x="984" y="190" font-size="14" fill="#bcb2ca">It answers with</text>
+<text x="984" y="210" font-size="14" fill="#bcb2ca">another relay, which</text>
+<text x="984" y="230" font-size="14" fill="#bcb2ca">waits for your</text>
+<text x="984" y="250" font-size="14" fill="#bcb2ca">decision again.</text>
+<path d="M236 196 L266 196" fill="none" stroke="#bcb2ca" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M468 196 L498 196" fill="none" stroke="#bcb2ca" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M700 196 L730 196" fill="none" stroke="#bcb2ca" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M932 196 L962 196" fill="none" stroke="#bcb2ca" stroke-width="2" marker-end="url(#punta)"/>
+<path d="M1064 274 L1064 304 L600 304 L600 276" fill="none" stroke="#bcb2ca" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#punta)"/>
+<rect x="785.2" y="279" width="93.5" height="21" rx="4" fill="#100e16"/>
+<text x="832" y="294" font-size="13" fill="#bcb2ca" text-anchor="middle">back to you</text>
+<rect x="40" y="334" width="1120" height="52" rx="12" fill="#3a2d55" stroke="#c5afff" stroke-width="1.5"/>
+<rect x="56" y="348" width="143.7" height="24" rx="12" fill="#c5afff"/>
+<text x="127.8" y="365" font-size="13" fill="#171025" font-weight="700" text-anchor="middle" letter-spacing="0.6">PROPOSE ONLY</text>
+<text x="213.7" y="366" font-size="15" fill="#efe7ff" font-weight="600">Sessions never send, merge or approve anything on their own.</text>
+<text x="40" y="422" font-size="13" fill="#bcb2ca">The roles (analyst, builder) are examples: you choose them when you set up the team.</text>
+</svg>
